@@ -25,9 +25,8 @@ Two skills are installed under `.agents/skills/` (mirrored in `.claude/skills/`)
 ## Project structure
 
 - **`packages/agents/`** — Pure-Dart Genkit package (web-safe, zero Flutter
-  imports). Contains the agents/tools/schemas under `lib/src/`, the Genkit
-  Developer UI entrypoint (`bin/dev_ui.dart`), and tests using a fake scripted
-  model (`test/helpers/scripted_model.dart`).
+  imports). Contains the agents/tools/schemas under `lib/src/` and tests using
+  a fake scripted model (`test/helpers/scripted_model.dart`).
 - **`packages/cli/`** — Standalone Dart CLI package (`bin/cli.dart`) with
   `foodFinder` and `cityRoutePlanner` injected by default.
 - **`lib/`** — Minimal Flutter app (no Clean Architecture, no l10n, no
@@ -80,7 +79,6 @@ Two skills are installed under `.agents/skills/` (mirrored in `.claude/skills/`)
 |---|---|
 | Install dependencies | `fvm flutter pub get` |
 | Run CLI | `cd packages/cli && fvm dart run` |
-| Open Genkit Developer UI | `cd packages/agents && npx genkit-cli start -- fvm dart run bin/dev_ui.dart` |
 | Run Flutter app (Chrome) | `fvm flutter run -d chrome --dart-define-from-file=secrets.json` |
 | Regenerate Genkit schemas | `cd packages/agents && fvm dart run build_runner build` |
 | Format | `fvm dart format -l 100 .` |

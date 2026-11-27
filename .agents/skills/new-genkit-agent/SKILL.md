@@ -10,8 +10,8 @@ description: >-
 # Add a Genkit agent to the workshop
 
 Agents live in `packages/agents/` (pure Dart, web-safe) and can be run from
-the CLI package (`packages/cli/bin/cli.dart`), the Genkit Developer UI
-(`packages/agents/bin/dev_ui.dart`), or directly inside the Flutter app (`lib/`).
+the CLI package (`packages/cli/bin/cli.dart`) or directly inside the Flutter
+app (`lib/`).
 
 Load the `developing-genkit-dart` skill for Genkit 1.0 API details. Its
 `references/agents*.md` files are the source of truth.
@@ -74,5 +74,4 @@ delegations:
 - [ ] `fvm flutter analyze --fatal-infos`
 - [ ] `cd packages/agents && fvm dart test`
 - [ ] `fvm flutter test`
-- [ ] Optional: try it in the CLI (`cd packages/cli && fvm dart run`) or Genkit
-      Developer UI (`cd packages/agents && npx genkit-cli start -- fvm dart run bin/dev_ui.dart`).
+- [ ] Optional: try it in the CLI (`cd packages/cli && fvm dart run`).
