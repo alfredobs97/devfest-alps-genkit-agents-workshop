@@ -1,8 +1,7 @@
+import 'package:agents/src/food_finder/static_response.dart';
 import 'package:genkit/genkit.dart';
 
 import 'food_finder_schemas.dart';
-// ignore: unused_import, used when implementing the tool below.
-import 'static_response.dart';
 
 const searchTurinPlacesToolName = 'searchTurinPlaces';
 
@@ -11,13 +10,12 @@ Tool<PlaceSearchInput, PlaceSearchResult> defineSearchTurinPlacesTool(
 ) {
   return ai.defineTool(
     name: searchTurinPlacesToolName,
-    // TODO(workshop): Write a clear description so the model knows when to call this tool.
-    description: '',
+    description:
+        'Searches curated restaurants and cafés in Turin, Italy. '
+        'Filter by category ("restaurant", "cafe", or "any"), optional '
+        'neighborhood, and optional budget ("low", "medium", "high").',
     inputSchema: PlaceSearchInput.$schema,
     outputSchema: PlaceSearchResult.$schema,
-    fn: (input, _) async {
-      // TODO(workshop): Call `searchStaticTurinPlaces(input)` and return `.response(...)`.
-      throw UnimplementedError('Implement searchTurinPlaces');
-    },
+    fn: (input, _) async => .response(searchStaticTurinPlaces(input)),
   );
 }

@@ -16,8 +16,8 @@ extension AgentUiInfo on AgentId {
   };
 
   String get concepts => switch (this) {
-    AgentId.foodFinder => 'defineAgent · system prompt · streaming',
-    AgentId.cityRoutePlanner => 'defineAgent · system prompt · sessions',
+    AgentId.foodFinder => 'defineAgent · defineTool · searchTurinPlaces',
+    AgentId.cityRoutePlanner => 'defineAgent · defineTool · getTurinLandmarks',
   };
 
   IconData get icon => switch (this) {
