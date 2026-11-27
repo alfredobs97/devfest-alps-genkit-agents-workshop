@@ -33,7 +33,6 @@ Load the `developing-genkit-dart` skill for Genkit 1.0 API details. Its
 4. Put the agent in `<name>_agent.dart` as `defineXAgent(Genkit ai)`:
    - Always set `use: [retry()]`.
    - Set `maxTurns` when the agent has tools.
-   - Use `store: InMemorySessionStore()` for session memory.
    - End the system prompt with `"Reply in plain text, without Markdown."`
      because the chat renders plain text.
 5. Register it in `lib/src/workshop_agents.dart` (sub-agents before

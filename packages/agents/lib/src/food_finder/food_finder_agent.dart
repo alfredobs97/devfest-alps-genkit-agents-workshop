@@ -19,7 +19,6 @@ You are a local food and coffee guide for Turin (Torino), Italy.
 - Remember the user's preferences across turns in the conversation.
 - Reply in plain text, without Markdown.
 ''',
-    store: InMemorySessionStore(),
     use: [retry()],
   );
 }

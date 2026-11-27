@@ -18,7 +18,6 @@ You are a walking-route planner for Turin (Torino), Italy.
 - Remember the user's preferences if they ask to adjust the route in follow-up turns.
 - Reply in plain text, without Markdown.
 ''',
-    store: InMemorySessionStore(),
     use: [retry()],
   );
 }
