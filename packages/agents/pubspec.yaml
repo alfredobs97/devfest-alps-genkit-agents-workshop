@@ -1,0 +1,23 @@
+name: agents
+description: >
+  The five workshop agents, written with Genkit Dart. Pure Dart and web-safe:
+  no Flutter and no dart:io under lib/, so the Flutter app can run them
+  in-process on every platform (including the web).
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.12.2
+
+resolution: workspace
+
+dependencies:
+  genkit: ^1.0.2
+  genkit_google_genai: ^1.1.0
+  schemantic: ^1.0.0
+
+dev_dependencies:
+  build_runner: ^2.4.0
+  schemantic_builder: ^1.0.0
+  test: ^1.25.15
+  very_good_analysis: ^10.0.0
